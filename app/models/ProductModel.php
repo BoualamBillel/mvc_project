@@ -158,8 +158,9 @@ class ProductEntity
     {
         if (strlen($name) < $this::NAME_MIN_LENGHT) {
             throw new Error('Name is too short, minimum length is ' . $this::NAME_MIN_LENGHT);
+        }else {
+            $this->name = $name;
         }
-        $this->name = $name;
     }
     function setPrice(float $price)
     {
